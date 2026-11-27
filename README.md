@@ -1,6 +1,6 @@
 <div align="center">
 
-# k0m1d3v
+# 0x3mme **aka** k0m1d3v
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A9A9A9&center=true&vCenter=true&width=440&lines=DFIR+%7C+Digital+Forensics;OSINT+%7C+Information+Gathering;Network+%7C+Protocol+Analysis;Sec+%7C+Offensive+%2F+Defensive)](https://git.io/typing-svg)
 
