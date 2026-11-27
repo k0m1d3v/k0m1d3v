@@ -26,30 +26,22 @@
 ### Projects
 
 - **[3mme_PortScanner](https://github.com/k0m1d3v/3mme_PortScanner)** — TCP port scanner · `Python`
-- **[WinNetworkManager](https://github.com/k0m1d3v/WinNetworkManager)** — Monitors per-process UDP/TCP rates on Windows, filters by process name, inspects active connections · `C#`
-- **[Chat-Analyzer](https://github.com/k0m1d3v/Chat-The-rapist)** — CLI that parses exported WhatsApp chats and runs them through the OpenAI API to extract conversational metrics · `Python`
 - **[SwissKnife](https://github.com/k0m1d3v/SwissKnife)** — Modular, portable multi-tool utility for Windows · `C# / WPF / .NET`
 - **[CAA-Communication](https://github.com/k0m1d3v/CAA-Communication)** — Open-source AAC (Augmentative and Alternative Communication) web app with pictogram-based interaction · `Vue / Firebase / Pinia / TailwindCSS`
+and much more, have a look!
 
 ---
 
 ### Stack
 
 `Python` `C#` `.NET / WPF` `JavaScript` `Vue` `PHP`
+`Java` `C` `GoLang` `Typescript` `C++` `Docker` `SQL`
 
 Also used: OpenCV · MediaPipe · Firebase · Supabase · Vite · TailwindCSS
-
-<div align="center">
-
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=k0m1d3v&layout=compact&theme=transparent&hide_border=true&langs_count=8&text_color=808080" />
-
-</div>
 
 ---
 
 ### Working towards
-
-- TOLC-S and enrollment in Sicurezza dei Sistemi e delle Reti Informatiche
 - Practical DFIR/OSINT skills outside coursework (labs, CTFs, write-ups)
 
 ---
