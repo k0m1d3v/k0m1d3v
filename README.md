@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A9A9A9&center=true&vCenter=true&width=440&lines=DFIR+%7C+Digital+Forensics;OSINT+%7C+Information+Gathering;Network+%7C+Protocol+Analysis;Sec+%7C+Offensive+%2F+Defensive)](https://git.io/typing-svg)
 
-**IT diploma** (Informatica e Telecomunicazioni) · **Incoming student** — Sicurezza dei Sistemi e delle Reti Informatiche
+**IT diploma** (Informatica e Telecomunicazioni) · **Student of** — Sicurezza dei Sistemi e delle Reti Informatiche **at** Università degli Studi di Milano
 
 *Interested in how systems fail, how that failure is investigated, and how to close the gap between the two.*
 
